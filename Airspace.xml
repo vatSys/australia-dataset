@@ -984,13 +984,13 @@
         <SID Name="REPOK1" Type="NonJet" />
         <SID Name="SOLUS6" />
         <SID Name="YNRV5" Type="Jet" />
-        <STAR Name="DAYL5A" Type="NonJet" ApproachName="RNPZ" />
-        <STAR Name="IPMO2A" ApproachName="RNPZ" />
-        <STAR Name="JULI8A" ApproachName="RNPZ" />
-        <STAR Name="KABL3A" ApproachName="RNPZ" />
-        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNPZ" />
-        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNPZ" />
-        <STAR Name="SOLU3A" ApproachName="RNPZ" />
+        <STAR Name="DAYL5A" Type="NonJet" ApproachName="RNP" />
+        <STAR Name="IPMO2A" ApproachName="RNP" />
+        <STAR Name="JULI8A" ApproachName="RNP" />
+        <STAR Name="KABL3A" ApproachName="RNP" />
+        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNP" />
+        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNP" />
+        <STAR Name="SOLU3A" ApproachName="RNP" />
       </Runway>
       <Runway Name="21" DataRunway="21">
         <SID Name="AMANA5" Type="Jet" />
@@ -1006,11 +1006,11 @@
         <SID Name="REPOK1" Type="NonJet" />
         <SID Name="SOLUS6" />
         <SID Name="YNRV5" Type="Jet" />
-        <STAR Name="IPMO2A" ApproachName="RNPZ" />
-        <STAR Name="JULI8A" ApproachName="RNPZ" />
-        <STAR Name="KABL3A" ApproachName="RNPZ" />
-        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNPZ" />
-        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNPZ" />
+        <STAR Name="IPMO2A" ApproachName="RNP" />
+        <STAR Name="JULI8A" ApproachName="RNP" />
+        <STAR Name="KABL3A" ApproachName="RNP" />
+        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNP" />
+        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNP" />
         <STAR Name="SOLU3A" />
       </Runway>
       <Runway Name="24" DataRunway="24">
@@ -1028,10 +1028,10 @@
         <SID Name="SOLUS6" />
         <SID Name="YNRV5" Type="Jet" />
         <STAR Name="IPMO2A" />
-        <STAR Name="JULI8A" ApproachName="RNPZ" />
-        <STAR Name="KABL3A" ApproachName="RNPZ" />
-        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNPZ" />
-        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNPZ" />
+        <STAR Name="JULI8A" ApproachName="RNP" />
+        <STAR Name="KABL3A" ApproachName="RNP" />
+        <STAR Name="LAVE3A" Type="NonJet" ApproachName="RNP" />
+        <STAR Name="SAPK4A" Type="NonJet" ApproachName="RNP" />
         <STAR Name="SOLU3A" />
       </Runway>
       <Runway Name="03V" DataRunway="03">
@@ -18853,22 +18853,28 @@ SAGLI
     <Approach Name="LOCZ" Airport="YPED" Runway="18">
       <Route>UPTUN/NIPOL/-344140.330+1383703.300</Route>
     </Approach>
+    <Approach Name="RNP" Airport="YPPH" Runway="06">
+      <Transition Name="LENNY">LENNY</Transition>
+      <Route>PH2WF/-315627.560+1155733.130</Route>
+    </Approach>
+    <Approach Name="RNP" Airport="YPPH" Runway="21">
+      <Transition Name="HAIGH">HAIGH</Transition>
+      <Transition Name="KOORI">KOORI/HAIGH</Transition>
+      <Transition Name="PH2ND">PH2ND/HAIGH</Transition>
+      <Transition Name="WOOFY">WOOFY/PH2ND/HAIGH</Transition>
+      <Route>PH2NF/-315542.940+1155806.470</Route>
+    </Approach>
+    <Approach Name="RNP" Airport="YPPH" Runway="24">
+      <Transition Name="SPUDO">SPUDO</Transition>
+      <Route>KOORI/PH2EF/-315551.270+1155843.650</Route>
+    </Approach>
     <Approach Name="RNPZ" Airport="YPPH" Runway="03">
-      <Route>BITUM/PH2SF/-315731.460+1155734.860</Route>
-    </Approach>
-    <Approach Name="RNPZ" Airport="YPPH" Runway="06">
-      <Route>LENNY/PH2WF/-315627.560+1155733.130</Route>
-    </Approach>
-    <Approach Name="RNPZ" Airport="YPPH" Runway="21">
-      <Transition Name="KOORI">KOORI</Transition>
-      <Transition Name="WOOFY">WOOFY/PH2ND</Transition>
-      <Route>HAIGH/PH2NF/-315542.940+1155806.470</Route>
-    </Approach>
-    <Approach Name="RNPZ" Airport="YPPH" Runway="24">
-      <Route>SPUDO/KOORI/PH2EF/-315551.270+1155843.650</Route>
+      <Transition Name="BITUM">BITUM</Transition>
+      <Route>PH2SF/-315731.460+1155734.860</Route>
     </Approach>
     <Approach Name="RNP-ARX" Airport="YPPH" Runway="03">
-      <Route>KARGO/PH010/PH020/-320240.037+1155837.969/-320215.775+1155757.105/-320143.372+1155725.048/-320105.038+1155703.982/-320023.388+1155655.339/-315957.900+1155656.537/PH030/-315731.460+1155734.860</Route>
+      <Transition Name="KARGO">KARGO</Transition>
+      <Route>PH010/PH020/-320240.037+1155837.969/-320215.775+1155757.105/-320143.372+1155725.048/-320105.038+1155703.982/-320023.388+1155655.339/-315957.900+1155656.537/PH030/-315731.460+1155734.860</Route>
     </Approach>
     <Approach Name="RNPZ" Airport="YSCB" Runway="35">
       <Transition Name="CB2SD">CB2SD</Transition>
