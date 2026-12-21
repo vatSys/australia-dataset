@@ -479,6 +479,11 @@
             Gets or sets the current state.
             </summary>
         </member>
+        <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMAircraftDTO.ID">
+            <summary>
+            Gets or sets the ID.
+            </summary>
+        </member>
         <member name="T:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMDepartureDTO">
             <summary>
             CDM departure information.
@@ -514,6 +519,21 @@
             DTO for CDM Results.
             </summary>
         </member>
+        <member name="T:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.ResultType">
+            <summary>
+            Specifies the type of result, such as aircraft or ground stop.
+            </summary>
+        </member>
+        <member name="F:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.ResultType.AIRCRAFT">
+            <summary>
+            Aircraft.
+            </summary>
+        </member>
+        <member name="F:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.ResultType.GROUND_STOP">
+            <summary>
+            Ground stop.
+            </summary>
+        </member>
         <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.Aircraft">
             <summary>
             Gets or sets the aircraft associated with this result.
@@ -537,6 +557,16 @@
         <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.Slot">
             <summary>
             Gets or sets a valid and correlated slot.
+            </summary>
+        </member>
+        <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.AffectedByGroundStop">
+            <summary>
+            Gets or sets a value indicating whether the entity is affected by a ground stop.
+            </summary>
+        </member>
+        <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMResultDTO.Type">
+            <summary>
+            Gets or sets the result type.
             </summary>
         </member>
         <member name="T:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMSlotDTO">
@@ -582,6 +612,11 @@
         <member name="F:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMSlotTypes.EARLY_NONCOMPLIANT">
             <summary>
             Early with a slot.
+            </summary>
+        </member>
+        <member name="F:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMSlotTypes.UNSEQUENCED">
+            <summary>
+            Aircraft that couldnt be allocated a final departure slot.
             </summary>
         </member>
         <member name="T:MaxRumsey.OzStripsPlugin.GUI.Shared.CDMState">
@@ -682,6 +717,11 @@
         <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.ConnectionMetadataDTO.Callsign">
             <summary>
             Gets or sets the user callsign.
+            </summary>
+        </member>
+        <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.ConnectionMetadataDTO.VatsimID">
+            <summary>
+            Gets or sets the user's vatsim id.
             </summary>
         </member>
         <member name="P:MaxRumsey.OzStripsPlugin.GUI.Shared.ConnectionMetadataDTO.TraceID">
