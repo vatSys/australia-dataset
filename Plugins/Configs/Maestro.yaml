@@ -1,17 +1,10 @@
-# Set to false if the AIS team needs to maintain control over which version of the plugin is installed
-# (for compatibility with the server and provided configuration file)
-CheckForUpdates: false
-
 Logging:
   LogLevel: Information
   MaxFileAgeDays: 4
 
 Server:
   Uri: https://vatpac-maestro.eoinmotherway.dev/hub
-  Environments:
-  - VATSIM
-  - SweatBox-1
-  - SweatBox-2
+  AutoConnect: true
   TimeoutSeconds: 30
   Permissions:
     ChangeTerminalConfiguration: [Flow]

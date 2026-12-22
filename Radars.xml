@@ -260,10 +260,6 @@
     <Lat>-17.9546</Lat>
     <Long>122.233956111111</Long>
   </Radar>
-  <Radar Name="Karratha" Type="PRI" Elevation="105" MaxRange="250">
-    <Lat>-20.7075319444444</Lat>
-    <Long>116.773775</Long>
-  </Radar>
   <Radar Name="Wannoo" Type="ADSB" Elevation="469" MaxRange="250">
     <Lat>-26.8159111111111</Lat>
     <Long>114.613073888889</Long>
@@ -508,7 +504,7 @@
     <Lat>-30.3205555555556</Lat>
     <Long>153.116388888889</Long>
   </Radar>
-  <Radar Name="Gingin" Type="SSR_ModeC" Elevation="247" MaxRange="3">
+  <Radar Name="Gingin" Type="SMR_ADSB" Elevation="247" MaxRange="3">
     <Lat>-31.4652777777778</Lat>
     <Long>115.863333333333</Long>
   </Radar>
@@ -760,5 +756,12 @@
     <Lat>-9.45532222222222</Lat>
     <Long>147.164572222222</Long>
   </Radar>
-<Radar Name="Kalamunda" Type="SSR_ModeC" Elevation="1184" MaxRange="255"><Lat>31.99097</Lat><Long>116.071493888889</Long></Radar>
-  </Radars>
+  <Radar Name="Karratha" Type="ADSB" Elevation="1184" MaxRange="255">
+    <Lat>-20.707534</Lat>
+    <Long>116.773751</Long>
+  </Radar>
+  <Radar Name="Kalamunda" Type="SSR_ModeC" Elevation="1184" MaxRange="255">
+   <Lat>-31.99097</Lat>
+   <Long>116.071493888889</Long>
+  </Radar>
+</Radars>

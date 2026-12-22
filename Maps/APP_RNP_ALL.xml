@@ -203,10 +203,12 @@
       <Point>PJ2SL</Point>
       <Point>PPFNA</Point>
       <Point>PPFND</Point>
-      <Point>BITUM</Point>
       <Point>LENNY</Point>
-      <Point>KOORI</Point>
+      <Point>HAIGH</Point>
+      <Point>PH2ND</Point>
       <Point>WOOFY</Point>
+      <Point>SPUDO</Point>
+      <Point>BITUM</Point>
       <Point>PTNND</Point>
       <Point>PTNNE</Point>
       <Point>PTNNG</Point>
@@ -375,9 +377,6 @@
       <Point>PJ2WF</Point>
       <Point>PJ2EF</Point>
       <Point>PPFNF</Point>
-      <Point>PH2SF</Point>
-      <Point>PH2WF</Point>
-      <Point>PH2NF</Point>
       <Point>PH2EF</Point>
       <Point>PTNNF</Point>
       <Point>PTNSF</Point>
@@ -389,6 +388,10 @@
       <Point>RI2WF</Point>
       <Point>PEBRA</Point>
       <Point>SSYNF</Point>
+      <Point>SYDNM</Point>
+      <Point>SSYEM</Point>
+      <Point>SYDSM</Point>
+      <Point>SSYSM</Point>
       <Point>LM500</Point>
       <Point>LM400</Point>
       <Point>LM610</Point>
@@ -469,8 +472,10 @@
       <Point>PJ2EI</Point>
       <Point>PJ2SI</Point>
       <Point>PPFNI</Point>
-      <Point>HAIGH</Point>
-      <Point>SPUDO</Point>
+      <Point>PH2WF</Point>
+      <Point>PH2NF</Point>
+      <Point>KOORI</Point>
+      <Point>PH2SF</Point>
       <Point>PTNNI</Point>
       <Point>PTNSI</Point>
       <Point>SB3NA</Point>
@@ -3246,9 +3251,6 @@
       <Point>PJ2WF</Point>
       <Point>PJ2EF</Point>
       <Point>PPFNF</Point>
-      <Point>PH2SF</Point>
-      <Point>PH2WF</Point>
-      <Point>PH2NF</Point>
       <Point>PH2EF</Point>
       <Point>PTNNF</Point>
       <Point>PTNSF</Point>
@@ -3260,6 +3262,10 @@
       <Point>RI2WF</Point>
       <Point>PEBRA</Point>
       <Point>SSYNF</Point>
+      <Point>SYDNM</Point>
+      <Point>SSYEM</Point>
+      <Point>SYDSM</Point>
+      <Point>SSYSM</Point>
       <Point>LM500</Point>
       <Point>LM400</Point>
       <Point>LM610</Point>
@@ -3911,8 +3917,10 @@
       <Point>PJ2EI</Point>
       <Point>PJ2SI</Point>
       <Point>PPFNI</Point>
-      <Point>HAIGH</Point>
-      <Point>SPUDO</Point>
+      <Point>PH2WF</Point>
+      <Point>PH2NF</Point>
+      <Point>KOORI</Point>
+      <Point>PH2SF</Point>
       <Point>PTNNI</Point>
       <Point>PTNSI</Point>
       <Point>SB3NA</Point>
@@ -4703,10 +4711,12 @@
       <Point>PJ2SL</Point>
       <Point>PPFNA</Point>
       <Point>PPFND</Point>
-      <Point>BITUM</Point>
       <Point>LENNY</Point>
-      <Point>KOORI</Point>
+      <Point>HAIGH</Point>
+      <Point>PH2ND</Point>
       <Point>WOOFY</Point>
+      <Point>SPUDO</Point>
+      <Point>BITUM</Point>
       <Point>PTNND</Point>
       <Point>PTNNE</Point>
       <Point>PTNNG</Point>
@@ -9337,12 +9347,17 @@
     <Line>PPFNI/PPFNF/-344734.960+1383815.420</Line>
     <Line>PPFNA/PPFNI</Line>
     <Line>PPFND/PPFNI</Line>
-    <Line>BITUM/PH2SF/-315731.460+1155734.860</Line>
-    <Line>LENNY/PH2WF/-315627.560+1155733.130</Line>
-    <Line>HAIGH/PH2NF/-315542.940+1155806.470</Line>
-    <Line>KOORI/HAIGH</Line>
-    <Line>WOOFY/PH2ND/HAIGH</Line>
-    <Line>SPUDO/KOORI/PH2EF/-315551.270+1155843.650</Line>
+    <Line>PH2WF/-315627.560+1155733.130</Line>
+    <Line>LENNY/PH2WF</Line>
+    <Line>PH2NF/-315542.940+1155806.470</Line>
+    <Line>HAIGH/PH2NF</Line>
+    <Line>KOORI/HAIGH/PH2NF</Line>
+    <Line>PH2ND/HAIGH/PH2NF</Line>
+    <Line>WOOFY/PH2ND/HAIGH/PH2NF</Line>
+    <Line>KOORI/PH2EF/-315551.270+1155843.650</Line>
+    <Line>SPUDO/KOORI</Line>
+    <Line>PH2SF/-315731.460+1155734.860</Line>
+    <Line>BITUM/PH2SF</Line>
     <Line>PTNNI/PTNNF/-143028.910+1322154.530</Line>
     <Line>PTNND/PTNNI</Line>
     <Line>PTNNE/PTNNI</Line>
