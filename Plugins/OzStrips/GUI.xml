@@ -1387,6 +1387,7 @@
             <summary>
             Initializes a new instance of the <see cref="T:MaxRumsey.OzStripsPlugin.GUI.Controls.SettingsWindowControl"/> class.
             </summary>
+            <param name="socketConn">Socket Controller.</param>
             <param name="aerodromes">List of aerodromes.</param>
         </member>
         <member name="M:MaxRumsey.OzStripsPlugin.GUI.Controls.SettingsWindowControl.ModalReturned(System.Object,MaxRumsey.OzStripsPlugin.GUI.ModalReturnArgs)">
@@ -2218,13 +2219,6 @@
             <param name="sender">Sender.</param>
             <param name="e">EventArgs.</param>
         </member>
-        <member name="M:MaxRumsey.OzStripsPlugin.GUI.MainFormController.LoginToCDM(System.Object,System.EventArgs)">
-            <summary>
-            Generate an auth token, and if successful, open the CDM site in a browser with the token.
-            </summary>
-            <param name="sender">Sender.</param>
-            <param name="e">Eventargs.</param>
-        </member>
         <member name="M:MaxRumsey.OzStripsPlugin.GUI.MainFormController.ShowQuickSearch">
             <summary>
             Opens the settings window.
@@ -2693,12 +2687,6 @@
             Sends circuit activity status to the server.
             </summary>
             <param name="status">Circuit enabled.</param>
-        </member>
-        <member name="M:MaxRumsey.OzStripsPlugin.GUI.SocketConn.RequestAuthenticationToken">
-            <summary>
-            Requests an authenticaiton token from the server.
-            </summary>
-            <returns>Token or string.Empty if it failed.</returns>
         </member>
         <member name="M:MaxRumsey.OzStripsPlugin.GUI.SocketConn.RequestCoordinator(System.Boolean)">
             <summary>
@@ -3466,15 +3454,6 @@
             <summary>
             Contains various helper methods.
             </summary>
-        </member>
-        <member name="M:MaxRumsey.OzStripsPlugin.GUI.Util.IsUnsetTime(System.DateTimeOffset)">
-            <summary>
-            Determines whether a time is a "no time" sentinel (DateTime/DateTimeOffset.MaxValue).
-            Checks the year rather than exact equality, because a MaxValue that has been
-            interpreted as local time arrives shifted by the UTC offset (e.g. 9999-12-31 12:59Z in AEDT).
-            </summary>
-            <param name="time">Time to check.</param>
-            <returns>Whether the time is unset.</returns>
         </member>
         <member name="M:MaxRumsey.OzStripsPlugin.GUI.Util.ShowErrorBox(System.String)">
             <summary>
